@@ -15,7 +15,7 @@ class CompanyInfo(models.Model):
 
 class MyInfo(models.Model):
     name = models.CharField(max_length=50, verbose_name="имя пользователя")
-    photo = models.FileField(verbose_name="фото")
+    photo = models.FileField(upload_to="photo", verbose_name="фото")
     profession = models.CharField(max_length=200, verbose_name="профессия")
     age = models.IntegerField(verbose_name="возраст")
 
